@@ -6,8 +6,8 @@ import com.qualcomm.robotcore.hardware.Gamepad;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class Shooter {
-    private final DcMotorEx wheels;
-    double MAX_RPM = 6000;
+    public final DcMotorEx wheels;
+    double MAX_RPM = 1200;
 //    DcMotor motor;
     public Shooter(HardwareMap hardwareMap){
         wheels = hardwareMap.get(DcMotorEx.class, "fWheels");

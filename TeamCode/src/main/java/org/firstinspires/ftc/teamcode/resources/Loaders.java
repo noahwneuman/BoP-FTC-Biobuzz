@@ -6,7 +6,7 @@ import com.qualcomm.robotcore.hardware.Gamepad;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class Loaders {
-    DcMotor loader;
+    public final DcMotor loader;
     public Loaders(HardwareMap hardwareMap){
         loader = hardwareMap.get(DcMotor.class,"loader");
         loader.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);

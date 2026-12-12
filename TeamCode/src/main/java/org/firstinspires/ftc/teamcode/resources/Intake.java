@@ -6,8 +6,7 @@ import com.qualcomm.robotcore.hardware.Gamepad;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class Intake {
-    private final DcMotor sWheel;
-
+    public final DcMotor sWheel;
     public Intake(HardwareMap hardwareMap) {
         sWheel = hardwareMap.get(DcMotor.class, "intake");
         sWheel.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);

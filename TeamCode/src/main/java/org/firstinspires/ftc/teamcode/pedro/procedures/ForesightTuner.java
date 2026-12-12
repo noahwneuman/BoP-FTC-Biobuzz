@@ -699,7 +699,7 @@ class ForwardBraking extends TuningOpMode<List<Double>> {
     public double maxPower = 0.7;
     public double minPower = 0.3;
     public double bias = 1.5;
-    public double brakingPower = 0.001;
+    public double brakingPower = 0.55;
     public double distance;
     public double IDLE_SECONDS = 1;
 
