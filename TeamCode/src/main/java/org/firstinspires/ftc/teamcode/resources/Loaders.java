@@ -12,7 +12,7 @@ public class Loaders {
         loader.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
     }
     public void loadUp(Gamepad gamepad1){
-        loader.setPower(gamepad1.left_trigger);
+        loader.setPower((gamepad1.square)? -1 : (gamepad1.triangle)? 1 : 0);
     }
     public void autoLoad(double power){
         loader.setPower(power);

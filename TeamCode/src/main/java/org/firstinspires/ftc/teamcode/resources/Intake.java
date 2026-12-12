@@ -12,8 +12,8 @@ public class Intake {
         sWheel.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
     }
 
-    public void update (Gamepad gamepad2) {
-        spin((gamepad2.y) ? 1 : (gamepad2.x) ? -1 : 0);
+    public void update (Gamepad gamepad1) {
+        spin(gamepad1.left_trigger - ((gamepad1.left_bumper)? 1 : 0));
     }
     public void spin(double power){
         sWheel.setPower(power);
