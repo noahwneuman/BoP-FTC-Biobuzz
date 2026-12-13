@@ -12,8 +12,14 @@ public class Loaders {
         loader.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
     }
     public void loadUp(Gamepad gamepad1){
-        loader.setPower(gamepad1.left_trigger);
+        double index = gamepad1.left_bumper ? -1d : 0d;
+        loader.setPower(index);
     }
+
+//    public void loadDown(Gamepad gamepad1){
+//        double reverseIndex = gamepad1.right_bumper ? 1d : 0d;
+//        loader.setPower(reverseIndex);
+//    }
     public void autoLoad(double power){
         loader.setPower(power);
     }

@@ -8,7 +8,7 @@ import org.firstinspires.ftc.teamcode.resources.Intake;
 //import org.firstinspires.ftc.teamcode.resources.Loaders;
 //import org.firstinspires.ftc.teamcode.resources.Shooter;
 
-@TeleOp(name = "DRIVE TEAM, CHOOSE THIS ONE")
+@TeleOp(name = "NO")
 public class Tele extends OpMode {
 
     Intake s;
