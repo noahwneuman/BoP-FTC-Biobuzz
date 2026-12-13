@@ -20,7 +20,7 @@ import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import org.firstinspires.ftc.teamcode.pedro.Constants;
 import org.firstinspires.ftc.teamcode.resources.LimeLightAT;
 
-@Autonomous
+@Autonomous @Deprecated
 public class PedroLight extends OpMode{
     private Follower follower;
     private LimeLightAT l;

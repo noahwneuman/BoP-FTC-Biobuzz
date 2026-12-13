@@ -20,7 +20,7 @@ import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 
 import org.firstinspires.ftc.teamcode.pedro.Constants;
 import org.firstinspires.ftc.teamcode.resources.Shooter;
-
+@Deprecated
 @Autonomous
 public class ScrimmageAuto extends OpMode {
     private Follower follower;

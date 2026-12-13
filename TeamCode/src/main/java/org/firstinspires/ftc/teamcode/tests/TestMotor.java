@@ -6,7 +6,7 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import org.firstinspires.ftc.teamcode.resources.Intake;
 import org.firstinspires.ftc.teamcode.resources.Loaders;
 import org.firstinspires.ftc.teamcode.resources.Shooter;
-
+@Deprecated
 @TeleOp(name = "HARDWARE TEST TELEOP" )
 public class TestMotor extends OpMode {
     Shooter s;

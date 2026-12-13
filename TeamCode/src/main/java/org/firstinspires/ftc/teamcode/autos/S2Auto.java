@@ -9,7 +9,7 @@ import org.firstinspires.ftc.teamcode.resources.Intake;
 import org.firstinspires.ftc.teamcode.resources.Loaders;
 import org.firstinspires.ftc.teamcode.resources.Shooter;
 
-@Autonomous
+@Autonomous(name = "Main Auto for Scrim")
 public class S2Auto extends LinearOpMode{
     DriveTrain d; //20in per sec
     ElapsedTime e;
@@ -28,10 +28,7 @@ public class S2Auto extends LinearOpMode{
         e.reset();
         while (true) {
             if (e.seconds() <= .75) {
-                d.fLeft.setPower(1);
-                d.fRight.setPower(1);
-                d.bLeft.setPower(1);
-                d.bRight.setPower(1);
+                d.autoPowers(0.75,0.75,0.75,0.75);
             }
             else if (e.seconds() <= 1) {
                 d.fLeft.setPower(0);
@@ -40,7 +37,7 @@ public class S2Auto extends LinearOpMode{
                 d.bRight.setPower(0);
             }
             else if (e.seconds() <= 2) {
-                s.wheels.setVelocity(1);
+                s.activate(1);
             }
             //commented out lines is the other option if the current one doesn't work
 //            else if (e.seconds() <= 4.4) {

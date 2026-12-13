@@ -19,7 +19,7 @@ import org.firstinspires.ftc.teamcode.pedro.Constants;
 import org.firstinspires.ftc.teamcode.resources.Intake;
 import org.firstinspires.ftc.teamcode.resources.Loaders;
 import org.firstinspires.ftc.teamcode.resources.Shooter;
-@Autonomous
+@Autonomous @Deprecated
 public class TuningTester extends OpMode {
 
     private Follower follower;

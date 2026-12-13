@@ -8,7 +8,7 @@ import org.firstinspires.ftc.teamcode.resources.Intake;
 import org.firstinspires.ftc.teamcode.resources.Loaders;
 import org.firstinspires.ftc.teamcode.resources.Shooter;
 
-@TeleOp(name = "NO")
+@TeleOp(name = "Drive Team, choose this one")
 public class Tele extends OpMode {
 
     Intake s;
@@ -28,6 +28,6 @@ public class Tele extends OpMode {
         s.update(gamepad1);
         d.mecanum(gamepad1);
         c.powerUp(gamepad1);
-        l.loadUp(gamepad1);
+        l.loading(gamepad1);
     }
 }

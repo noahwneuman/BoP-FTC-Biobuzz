@@ -21,7 +21,7 @@ import org.firstinspires.ftc.teamcode.pedro.Constants;
 import org.firstinspires.ftc.teamcode.resources.Intake;
 import org.firstinspires.ftc.teamcode.resources.Loaders;
 import org.firstinspires.ftc.teamcode.resources.Shooter;
-
+@Deprecated
 @Autonomous
 public class TemporaryAuto extends OpMode {
     private Follower follower;

@@ -4,7 +4,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
 import org.firstinspires.ftc.teamcode.resources.DriveTrain;
-
+@Deprecated
 public class DemoAuto extends LinearOpMode {
     DriveTrain d;
     ElapsedTime e;

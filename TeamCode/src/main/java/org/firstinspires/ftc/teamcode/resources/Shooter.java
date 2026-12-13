@@ -9,7 +9,7 @@ import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class Shooter {
     public final DcMotorEx wheels;
-    double MAX_RPM = 1200;
+    double MAX_RPM = 1180;
     public Shooter(HardwareMap hardwareMap){
         wheels = hardwareMap.get(DcMotorEx.class, "fWheels");
         wheels.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);

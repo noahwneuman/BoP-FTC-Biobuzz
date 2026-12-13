@@ -6,7 +6,7 @@ import com.qualcomm.robotcore.util.ElapsedTime;
 
 import org.firstinspires.ftc.teamcode.resources.DriveTrain;
 import org.firstinspires.ftc.teamcode.resources.LimeLightAT;
-
+@Deprecated
 @Autonomous
 public class TestLimeLight extends LinearOpMode {
 

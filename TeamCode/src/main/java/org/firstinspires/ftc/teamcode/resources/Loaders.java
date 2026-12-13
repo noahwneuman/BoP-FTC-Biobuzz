@@ -15,6 +15,10 @@ public class Loaders {
         double index = gamepad1.left_bumper ? -1d : 0d;
         loader.setPower(index);
     }
+    public  void loading(Gamepad gamepad1){
+        loader.setPower((gamepad1.square)? -0.9 : (gamepad1.triangle)? 1 : 0);
+
+    }
 
 //    public void loadDown(Gamepad gamepad1){
 //        double reverseIndex = gamepad1.right_bumper ? 1d : 0d;
