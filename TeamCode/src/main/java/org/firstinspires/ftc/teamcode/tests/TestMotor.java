@@ -21,7 +21,7 @@ public class TestMotor extends OpMode {
 
     @Override
     public void loop() {
-        s.test(gamepad1);
+        s.powerUp(gamepad1);
         l.loadUp(gamepad1);
         w.update(gamepad1);
     }

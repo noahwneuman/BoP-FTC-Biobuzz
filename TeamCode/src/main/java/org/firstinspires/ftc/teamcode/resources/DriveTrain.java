@@ -23,10 +23,10 @@ public class DriveTrain {
         double y = -gamepad1.left_stick_y;
         double x = gamepad1.left_stick_x;
         double r = gamepad1.right_stick_x;
-        fRight.setPower(y-x-r);
-        fLeft.setPower(y+x+r);
-        bLeft.setPower(y-x+r);
-        bRight.setPower(y+x-r);
+        fRight.setPower(y-x+r);
+        fLeft.setPower(y+x-r);
+        bLeft.setPower(y-x-r);
+        bRight.setPower(y+x+r);
     }
     public void autoPowers(double fL, double bL, double fR, double bR){
         fRight.setPower(fR);
